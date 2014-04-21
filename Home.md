@@ -30,7 +30,7 @@ Adding Custom Options
 If you want to add custom Options to the editor just do:
 
 <div class="snippet-container"><div class="sh_default snippet-wrap"><div class="snippet-menu sh_sourceCode"></div><pre class="snippet-textonly sh_sourceCode" style="display:none;" tabindex="0" contenteditable="">editor('createMenuItem', {"text": "TouchGlasses", //Text replaces icon if its not available
-                          "icon":"icon icon-glass", //This is a Font-Awesome Icon 
+                          "icon":"fa fa-glass", //This is a Font-Awesome Icon 
                           "tooltip": "Touch Glasses",
                           "custom": function(button, parameters){ 
                                         //Your Custom Function.
