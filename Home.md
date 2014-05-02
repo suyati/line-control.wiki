@@ -40,6 +40,18 @@ If you want to add custom Options to the editor just do:
                                                            //to your custom function.
  });</pre></div></div>
 
+Hide Button
+
+To hide one button, for example bold: 
+
+editor({"bold":false});
+
+Set Text
+
+To set saved text back to the editor:
+
+editor("setText","my text");
+
 Authors and Contributors
 
 LineControl is developed by Suyati Technologies. It is written and maintained by their Open Source Development Team:
