@@ -6,7 +6,7 @@ LineControl allows you to add a beautiful, responsive and fast online Text Edito
 
 and then in your script section just call:
 
-var editor = $("#placeHolder").Editor();
+    var editor = $("#placeHolder").Editor();
 
 ###Dependencies
 
@@ -29,7 +29,7 @@ LineControl uses HTML5 for some of its functions to deliver a faster user experi
 
 If you want to add custom Options to the editor just do:
 
-<div class="snippet-container"><div class="sh_default snippet-wrap"><div class="snippet-menu sh_sourceCode"></div><pre class="snippet-textonly sh_sourceCode" style="display:none;" tabindex="0" contenteditable="">editor('createMenuItem', {"text": "TouchGlasses", //Text replaces icon if its not available
+    editor('createMenuItem', {"text": "TouchGlasses", //Text replaces icon if its not available
                           "icon":"fa fa-glass", //This is a Font-Awesome Icon 
                           "tooltip": "Touch Glasses",
                           "custom": function(button, parameters){ 
@@ -38,7 +38,7 @@ If you want to add custom Options to the editor just do:
                                     },
                           "params": {'option1':"value1"} //Any custom parameters you want to pass
                                                            //to your custom function.
- });</pre></div></div>
+    });
 
 ###Show/Hide toolbar buttons
 
