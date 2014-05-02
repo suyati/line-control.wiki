@@ -44,13 +44,13 @@ If you want to add custom Options to the editor just do:
 
 To hide one button, for example bold: 
 
-editor({"bold":false});
+    editor({"bold":false});
 
 ###Set Text
 
 To set saved text back to the editor:
 
-editor("setText","my text");
+    editor("setText","my text");
 
 ###Authors and Contributors
 
