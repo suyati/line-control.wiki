@@ -40,7 +40,6 @@ If you want to add custom Options to the editor just do:
                                                            //to your custom function.
  });</pre></div></div>
 
-Read more about extending LineControl here
 Authors and Contributors
 
 LineControl is developed by Suyati Technologies. It is written and maintained by their Open Source Development Team:
