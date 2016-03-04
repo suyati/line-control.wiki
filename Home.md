@@ -63,4 +63,4 @@ LineControl is developed by Suyati Technologies. It is written and maintained by
 
 ###Support or Contact
 
-Have Suggestions? Want to give us something to do? Contact us at : support@suyati.com
+Have Suggestions? Want to give us something to do? Contact us at : lcsupport@suyati.com
