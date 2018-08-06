@@ -8,7 +8,7 @@ and then in your script section just call:
 
     var editor = $("#placeHolder").Editor();
 
-###Dependencies
+### Dependencies
 
 LineControl is built as a JQuery Plugin and supports Jquery 2.1.0. LineControl is also built for responsiveness and uses Twitter Bootstrap and Font-Awesome icons to render its Interface. The following is required for your LineControl to function perfectly
 
@@ -16,7 +16,7 @@ LineControl is built as a JQuery Plugin and supports Jquery 2.1.0. LineControl i
     Twitter Bootstrap (3.1.1)
     Font-Awesome (4.0.3)
 
-###Browser Support
+### Browser Support
 
 LineControl uses HTML5 for some of its functions to deliver a faster user experience. LineControl works well for most Modern browsers:
 
@@ -25,7 +25,7 @@ LineControl uses HTML5 for some of its functions to deliver a faster user experi
     Safari
     Internet Explorer (>=10)
 
-###Adding Custom Options
+### Adding Custom Options
 
 If you want to add custom Options to the editor just do:
 
@@ -40,19 +40,19 @@ If you want to add custom Options to the editor just do:
                                                            //to your custom function.
     });
 
-###Show/Hide toolbar buttons
+### Show/Hide toolbar buttons
 
 To hide one button, for example bold: 
 
     editor({"bold":false});
 
-###Set Text
+### Set Text
 
 To set saved text back to the editor:
 
     editor("setText","my text");
 
-###Authors and Contributors
+### Authors and Contributors
 
 LineControl is developed by Suyati Technologies. It is written and maintained by their Open Source Development Team:
 
@@ -61,6 +61,6 @@ LineControl is developed by Suyati Technologies. It is written and maintained by
     Naveen Bos TM (@naveenbos)
     Sujith Panikkam (@spanikkam)
 
-###Support or Contact
+### Support or Contact
 
 Have Suggestions? Want to give us something to do? Contact us at : lcsupport@suyati.com
