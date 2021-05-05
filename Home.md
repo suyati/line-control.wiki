@@ -54,28 +54,28 @@ To set saved text back to the editor:
 
 ### MySQL Integration (Posting and Getting for editing) by @KK4HFJ
 
-<script>
-	$(document).ready(function() 
-	{
-	  $("#txtEditor").Editor();
-	});
-</script>
+`<script>`
+	`$(document).ready(function() `
+	`{`
+	  `$("#txtEditor").Editor();`
+	`});`
+`</script>`
 
-<script>
-function postText() {
-	var contents = $("#txtEditor").Editor("getText");
+`<script>`
+`function postText() {`
+	`var contents = $("#txtEditor").Editor("getText");`
 	
 	
-	$.ajax({
-			type : "POST",  //type of method
-			url  : "contents_post.php",  //your page
-			data : { contents : contents },// passing the values
-			success: function(res){  
-					window.location.href = "index.php";
-				}
-		});
-	}
-</script>
+	`$.ajax({`
+			`type : "POST",  //type of method`
+			`url  : "contents_post.php",  //your page`
+			`data : { contents : contents },// passing the values`
+			`success: function(res){  `
+					`window.location.href = "index.php";`
+				`}`
+		`});`
+	`}`
+`</script>`
 		
 		
 <script>
